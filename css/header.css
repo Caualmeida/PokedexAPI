@@ -1,0 +1,17 @@
+header{
+    background-image: url("../midia/fundo_1.png");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4%;
+    padding-bottom: 4%;
+    border-bottom: 0.5em solid #6F6F6F;
+}
+
+.logoPokedex{
+    width: 15%;
+}
+
+.pokebola{
+    width: 10%;
+}

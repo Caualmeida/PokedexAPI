@@ -1,0 +1,70 @@
+.pesquisa{
+    background-color: #F1F1F1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.quantidadePoke{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2em;
+    color: #000000;
+    margin-left: 5%;
+    margin-top: 1.5%;
+    margin-bottom: 1.5%; 
+}
+
+.quantidadePoke p{
+    margin: 0%;
+    margin-left: 10%;
+}
+
+.barraPesquisa{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    margin-right: 5%;
+}
+
+.barraPesquisa .divInput{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    border: #C3C3C3 solid 1px;
+    border-radius: 25px;
+    padding: 1%;
+}
+
+.divInput img{
+    width: 2em;
+    height: 2em;
+}
+
+.barraPesquisa p{
+    margin: 0%;
+    font-weight: 600;
+    color: #413F3F;
+}
+
+.barraPesquisa input{
+    width: 18em;
+    height: 2em;
+    border-radius: 25px;
+    border: none;
+    padding-left: 10%;
+
+}
+
+.barraPesquisa input::placeholder{
+    color: #C3C3C3;
+}
+
+
+#total-pokemon{
+    font-weight: bold;
+}
+

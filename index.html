@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedéx</title>
+    <link rel="icon" href="midia/pokebola_1.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header class="container">
+        <img src="midia/logo_pokedex.png" alt="Pokedéx" class="logoPokedex">
+        <img src="midia/pokebola_1.png" alt="Pokebola" class="pokebola">
+    </header>
+    <main>
+        <div class="pesquisa container">
+            <div class="quantidadePoke">
+                <img src="midia/ico_pokedex.png" alt="Ícone da Pokedéx">
+                <p id="total-pokemon">0000</p>
+            </div>
+            <div class="barraPesquisa">
+                <p>Qual é esse pokémon? </p>
+                <div class="divInput">
+                    <input class="form-control" type="text" id="txt-busca" placeholder="Informe o nome"/>
+                    <img src="midia/lupa.png" alt="Ícone de lupa">
+                </div>
+            </div>
+        </div>
+        <div class="container bg-white text-dark p-5 d-flex flex-wrap gap-3 justify-content-center" id="listar-pokemons"></div>
+    </main>
+    <footer class="container">
+        <p>Desenvolvido por <b>Cauã Almeida</b></p>
+        <p>Consumindo dados de API</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
